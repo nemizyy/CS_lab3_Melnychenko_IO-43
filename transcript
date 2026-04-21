@@ -1,0 +1,25 @@
+# Reading C:/altera/91/modelsim_ase/tcl/vsim/pref.tcl 
+# Loading project my_project
+# Compile of half_add_lab1.v was successful.
+vsim work.half_add
+# vsim work.half_add 
+# Loading work.half_add
+add wave sim:/half_add/*
+do C:/Users/melnyk/Downloads/Stim.do
+# Load canceled
+run -all
+quit -sim
+vsim work.half_add
+# vsim work.half_add 
+# Loading work.half_add
+do C:/Users/melnyk/Downloads/Stim.do
+run
+add wave sim:/half_add/*
+run
+quit -sim
+vsim work.half_add
+# vsim work.half_add 
+# Loading work.half_add
+add wave sim:/half_add/*
+do C:/Users/melnyk/Downloads/Stim.do
+run -all
